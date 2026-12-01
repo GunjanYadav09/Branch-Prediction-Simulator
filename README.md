@@ -78,3 +78,10 @@ B.Tech CSE
 
 ### 4. Performance Comparison
 ![Performance Comparison](screenshots/performance-comparison.png)
+
+
+## Live Demo
+
+Try the Branch Prediction Simulator here:
+
+[Launch Branch Prediction Simulator](https://branch-prediction-simulator.streamlit.app)
