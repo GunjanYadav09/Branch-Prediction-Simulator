@@ -63,3 +63,18 @@ Note: This project uses a simplified educational CPU cycle calculation.
 Gunjan Yadav
 
 B.Tech CSE
+
+
+## Application Screenshots
+
+### 1. Main Dashboard
+![Main Dashboard](screenshots/branch-prediction-simulator.png)
+
+### 2. Prediction Results
+![Prediction Results](screenshots/prediction-results.png)
+
+### 3. Detailed Analysis
+![Detailed Analysis](screenshots/detailed-analysis.png)
+
+### 4. Performance Comparison
+![Performance Comparison](screenshots/performance-comparison.png)
